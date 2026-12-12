@@ -1,0 +1,10 @@
+{"time": 1794509255.8584232, "message": "training_started", "run_id": "progress-test", "model": "gender", "epochs": 100}
+{"time": 1794509256.358958, "message": "checkpoint_saved", "epoch": 1, "path": "runs-progress/progress-test/checkpoint_epoch_1.pt", "loss": 0.8832063019275666}
+{"time": 1794509256.3590863, "message": "epoch_completed", "epoch": 1, "avg_loss": 0.8832063019275666, "elapsed_seconds": 0.4143075942993164}
+{"time": 1794509256.5515172, "message": "checkpoint_saved", "epoch": 2, "path": "runs-progress/progress-test/checkpoint_epoch_2.pt", "loss": 0.23130810633301735}
+{"time": 1794509256.5516155, "message": "epoch_completed", "epoch": 2, "avg_loss": 0.23130810633301735, "elapsed_seconds": 0.6085262298583984}
+{"time": 1794509256.7320812, "message": "checkpoint_saved", "epoch": 3, "path": "runs-progress/progress-test/checkpoint_epoch_3.pt", "loss": 0.04517834479920566}
+{"time": 1794509256.7321768, "message": "epoch_completed", "epoch": 3, "avg_loss": 0.04517834479920566, "elapsed_seconds": 0.7882442474365234}
+{"time": 1794509256.9071562, "message": "checkpoint_saved", "epoch": 4, "path": "runs-progress/progress-test/checkpoint_epoch_4.pt", "loss": 0.016856779329827987}
+{"time": 1794509256.907265, "message": "epoch_completed", "epoch": 4, "avg_loss": 0.016856779329827987, "elapsed_seconds": 0.9709291458129883}
+{"time": 1794509256.9079545, "message": "max_time_reached", "elapsed_seconds": 1.0493075847625732}

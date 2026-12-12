@@ -1,0 +1,13 @@
+{
+  "run_id": "gender-1min-v3",
+  "model_name": "GenderClassifier",
+  "started_at": "2026-11-12 21:02:03",
+  "last_epoch": 1,
+  "best_loss": 0.6974591234325653,
+  "status": "completed",
+  "elapsed_seconds": 229.2021131515503,
+  "target_seconds": 60.0,
+  "target_epochs": 100,
+  "progress_percent": 100.0,
+  "last_checkpoint": ""
+}

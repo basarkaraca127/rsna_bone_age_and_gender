@@ -1,0 +1,9 @@
+{"time": 1794510610.3933911, "message": "checkpoint_saved", "epoch": 1, "loss": 0.7002703428268433, "path": "runs-time/time-check/checkpoint_epoch_1.pt"}
+{"time": 1794510610.452466, "message": "checkpoint_saved", "epoch": 2, "loss": 0.7004391193389893, "path": "runs-time/time-check/checkpoint_epoch_2.pt"}
+{"time": 1794510610.4870486, "message": "checkpoint_saved", "epoch": 3, "loss": 0.690183413028717, "path": "runs-time/time-check/checkpoint_epoch_3.pt"}
+{"time": 1794510610.5174584, "message": "checkpoint_saved", "epoch": 4, "loss": 0.6868860721588135, "path": "runs-time/time-check/checkpoint_epoch_4.pt"}
+{"time": 1794510610.5471852, "message": "checkpoint_saved", "epoch": 5, "loss": 0.6584572792053223, "path": "runs-time/time-check/checkpoint_epoch_5.pt"}
+{"time": 1794510610.578034, "message": "checkpoint_saved", "epoch": 6, "loss": 0.6668536424636841, "path": "runs-time/time-check/checkpoint_epoch_6.pt"}
+{"time": 1794510610.6098871, "message": "checkpoint_saved", "epoch": 7, "loss": 0.6357087850570678, "path": "runs-time/time-check/checkpoint_epoch_7.pt"}
+{"time": 1794510610.6417675, "message": "checkpoint_saved", "epoch": 8, "loss": 0.6586004495620728, "path": "runs-time/time-check/checkpoint_epoch_8.pt"}
+{"time": 1794510968.7031543, "message": "checkpoint_saved", "epoch": 9, "loss": 0.6907106458445996, "path": "runs-time/time-check/checkpoint_epoch_9.pt"}

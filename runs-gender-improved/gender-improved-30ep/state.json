@@ -1,0 +1,13 @@
+{
+  "run_id": "gender-improved-30ep",
+  "model_name": "GenderClassifier",
+  "started_at": "2026-12-06 19:43:25",
+  "last_epoch": 30,
+  "best_loss": 0.6160594165140835,
+  "status": "completed",
+  "elapsed_seconds": 1140.169328436,
+  "target_epochs": 30,
+  "target_seconds": null,
+  "progress_percent": 100.0,
+  "last_checkpoint": ""
+}

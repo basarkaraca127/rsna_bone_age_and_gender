@@ -1,0 +1,13 @@
+{
+  "run_id": "clean-gender",
+  "model_name": "GenderClassifier",
+  "started_at": "2026-11-12 21:09:57",
+  "last_epoch": 2,
+  "best_loss": 0.6740813056627909,
+  "status": "completed",
+  "elapsed_seconds": 0.8039613919972908,
+  "target_epochs": 2,
+  "target_seconds": null,
+  "progress_percent": 100.0,
+  "last_checkpoint": ""
+}

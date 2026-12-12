@@ -1,0 +1,10 @@
+{"time": 1794519135.8104384, "message": "checkpoint_saved", "epoch": 1, "loss": 124.48679976405397, "path": "/home/sylvan/rsna_bone_age/runs-male/male-boneage-10ep/checkpoint_epoch_1.pt"}
+{"time": 1794519156.0587177, "message": "checkpoint_saved", "epoch": 2, "loss": 59.4943768928223, "path": "/home/sylvan/rsna_bone_age/runs-male/male-boneage-10ep/checkpoint_epoch_2.pt"}
+{"time": 1794519174.728105, "message": "checkpoint_saved", "epoch": 3, "loss": 35.381262958023605, "path": "/home/sylvan/rsna_bone_age/runs-male/male-boneage-10ep/checkpoint_epoch_3.pt"}
+{"time": 1794519195.1358733, "message": "checkpoint_saved", "epoch": 4, "loss": 34.80520494221838, "path": "/home/sylvan/rsna_bone_age/runs-male/male-boneage-10ep/checkpoint_epoch_4.pt"}
+{"time": 1794519217.3614883, "message": "checkpoint_saved", "epoch": 5, "loss": 35.114165104135104, "path": "/home/sylvan/rsna_bone_age/runs-male/male-boneage-10ep/checkpoint_epoch_5.pt"}
+{"time": 1794519239.5344975, "message": "checkpoint_saved", "epoch": 6, "loss": 35.000924606021776, "path": "/home/sylvan/rsna_bone_age/runs-male/male-boneage-10ep/checkpoint_epoch_6.pt"}
+{"time": 1794519260.32357, "message": "checkpoint_saved", "epoch": 7, "loss": 34.64656437812849, "path": "/home/sylvan/rsna_bone_age/runs-male/male-boneage-10ep/checkpoint_epoch_7.pt"}
+{"time": 1794519282.1142364, "message": "checkpoint_saved", "epoch": 8, "loss": 34.28543052075985, "path": "/home/sylvan/rsna_bone_age/runs-male/male-boneage-10ep/checkpoint_epoch_8.pt"}
+{"time": 1794519303.0966134, "message": "checkpoint_saved", "epoch": 9, "loss": 34.367377218801664, "path": "/home/sylvan/rsna_bone_age/runs-male/male-boneage-10ep/checkpoint_epoch_9.pt"}
+{"time": 1794519322.996829, "message": "checkpoint_saved", "epoch": 10, "loss": 34.42991186203657, "path": "/home/sylvan/rsna_bone_age/runs-male/male-boneage-10ep/checkpoint_epoch_10.pt"}

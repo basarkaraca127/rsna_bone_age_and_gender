@@ -1,0 +1,13 @@
+{
+  "run_id": "male-short-2ep",
+  "model_name": "BoneAgeRegressor",
+  "started_at": "2026-11-12 23:30:10",
+  "last_epoch": 2,
+  "best_loss": 72.80364119659383,
+  "status": "completed",
+  "elapsed_seconds": 45.09471218700128,
+  "target_epochs": 2,
+  "target_seconds": null,
+  "progress_percent": 100.0,
+  "last_checkpoint": ""
+}

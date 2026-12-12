@@ -1,0 +1,13 @@
+{
+  "run_id": "time-check",
+  "model_name": "GenderClassifier",
+  "started_at": "2026-11-12 21:10:09",
+  "last_epoch": 9,
+  "best_loss": 0.6357087850570678,
+  "status": "completed",
+  "elapsed_seconds": 50.7062390209976,
+  "target_epochs": null,
+  "target_seconds": 10.0,
+  "progress_percent": 100.0,
+  "last_checkpoint": ""
+}

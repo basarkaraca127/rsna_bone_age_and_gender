@@ -1,0 +1,13 @@
+{
+  "run_id": "female-short-2ep",
+  "model_name": "BoneAgeRegressor",
+  "started_at": "2026-11-12 23:19:57",
+  "last_epoch": 2,
+  "best_loss": 64.04254147221614,
+  "status": "completed",
+  "elapsed_seconds": 37.729309949998424,
+  "target_epochs": 2,
+  "target_seconds": null,
+  "progress_percent": 100.0,
+  "last_checkpoint": ""
+}

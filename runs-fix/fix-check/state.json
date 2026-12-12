@@ -1,0 +1,13 @@
+{
+  "run_id": "fix-check",
+  "model_name": "GenderClassifier",
+  "started_at": "2026-11-12 20:59:35",
+  "last_epoch": 4,
+  "best_loss": 0.03731257929466665,
+  "status": "completed",
+  "elapsed_seconds": 1.0498130321502686,
+  "target_seconds": 1.0,
+  "target_epochs": 100,
+  "progress_percent": 100.0,
+  "last_checkpoint": ""
+}

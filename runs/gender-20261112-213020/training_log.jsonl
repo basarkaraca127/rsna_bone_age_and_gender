@@ -1,0 +1,10 @@
+{"time": 1794511876.3857348, "message": "checkpoint_saved", "epoch": 1, "loss": 0.6901485789125609, "path": "/home/sylvan/rsna_bone_age/runs/gender-20261112-213020/checkpoint_epoch_1.pt"}
+{"time": 1794511931.8573673, "message": "checkpoint_saved", "epoch": 2, "loss": 0.6847058902383465, "path": "/home/sylvan/rsna_bone_age/runs/gender-20261112-213020/checkpoint_epoch_2.pt"}
+{"time": 1794511988.330766, "message": "checkpoint_saved", "epoch": 3, "loss": 0.6742805795338329, "path": "/home/sylvan/rsna_bone_age/runs/gender-20261112-213020/checkpoint_epoch_3.pt"}
+{"time": 1794512044.7304578, "message": "checkpoint_saved", "epoch": 4, "loss": 0.6597176781068208, "path": "/home/sylvan/rsna_bone_age/runs/gender-20261112-213020/checkpoint_epoch_4.pt"}
+{"time": 1794512100.5370324, "message": "checkpoint_saved", "epoch": 5, "loss": 0.6452949621110041, "path": "/home/sylvan/rsna_bone_age/runs/gender-20261112-213020/checkpoint_epoch_5.pt"}
+{"time": 1794512156.7471178, "message": "checkpoint_saved", "epoch": 6, "loss": 0.6308246866044627, "path": "/home/sylvan/rsna_bone_age/runs/gender-20261112-213020/checkpoint_epoch_6.pt"}
+{"time": 1794512213.3309941, "message": "checkpoint_saved", "epoch": 7, "loss": 0.613109521300189, "path": "/home/sylvan/rsna_bone_age/runs/gender-20261112-213020/checkpoint_epoch_7.pt"}
+{"time": 1794512270.7516904, "message": "checkpoint_saved", "epoch": 8, "loss": 0.5927126852141318, "path": "/home/sylvan/rsna_bone_age/runs/gender-20261112-213020/checkpoint_epoch_8.pt"}
+{"time": 1794512328.2055435, "message": "checkpoint_saved", "epoch": 9, "loss": 0.5763647623963364, "path": "/home/sylvan/rsna_bone_age/runs/gender-20261112-213020/checkpoint_epoch_9.pt"}
+{"time": 1794512384.5226965, "message": "checkpoint_saved", "epoch": 10, "loss": 0.5559252444762525, "path": "/home/sylvan/rsna_bone_age/runs/gender-20261112-213020/checkpoint_epoch_10.pt"}

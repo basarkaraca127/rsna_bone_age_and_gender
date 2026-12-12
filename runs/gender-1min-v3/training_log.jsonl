@@ -1,0 +1,4 @@
+{"time": 1794510123.481338, "message": "training_started", "run_id": "gender-1min-v3", "model": "gender", "epochs": 100}
+{"time": 1794510352.7653303, "message": "checkpoint_saved", "epoch": 1, "path": "runs/gender-1min-v3/checkpoint_epoch_1.pt", "loss": 0.6974591234325653}
+{"time": 1794510352.7654495, "message": "epoch_completed", "epoch": 1, "avg_loss": 0.6974591234325653, "elapsed_seconds": 229.2021131515503}
+{"time": 1794510352.7656074, "message": "max_time_reached", "elapsed_seconds": 229.2021131515503}

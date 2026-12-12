@@ -1,0 +1,10 @@
+{"time": 1797004428.400841, "message": "checkpoint_saved", "epoch": 5, "loss": 134.2475340921499, "path": "/home/sylvan/rsna_bone_age/runs-new-improved/male-boneage-residual-50ep/checkpoint_epoch_5.pt"}
+{"time": 1797004590.6106548, "message": "checkpoint_saved", "epoch": 10, "loss": 129.89375972650103, "path": "/home/sylvan/rsna_bone_age/runs-new-improved/male-boneage-residual-50ep/checkpoint_epoch_10.pt"}
+{"time": 1797004754.4050314, "message": "checkpoint_saved", "epoch": 15, "loss": 121.01263840746674, "path": "/home/sylvan/rsna_bone_age/runs-new-improved/male-boneage-residual-50ep/checkpoint_epoch_15.pt"}
+{"time": 1797004917.3109446, "message": "checkpoint_saved", "epoch": 20, "loss": 108.3136636752711, "path": "/home/sylvan/rsna_bone_age/runs-new-improved/male-boneage-residual-50ep/checkpoint_epoch_20.pt"}
+{"time": 1797005079.8808303, "message": "checkpoint_saved", "epoch": 25, "loss": 92.39004258008299, "path": "/home/sylvan/rsna_bone_age/runs-new-improved/male-boneage-residual-50ep/checkpoint_epoch_25.pt"}
+{"time": 1797005242.2992413, "message": "checkpoint_saved", "epoch": 30, "loss": 73.58228672361994, "path": "/home/sylvan/rsna_bone_age/runs-new-improved/male-boneage-residual-50ep/checkpoint_epoch_30.pt"}
+{"time": 1797005406.008095, "message": "checkpoint_saved", "epoch": 35, "loss": 52.79600554881744, "path": "/home/sylvan/rsna_bone_age/runs-new-improved/male-boneage-residual-50ep/checkpoint_epoch_35.pt"}
+{"time": 1797005568.8100286, "message": "checkpoint_saved", "epoch": 40, "loss": 33.20585924469847, "path": "/home/sylvan/rsna_bone_age/runs-new-improved/male-boneage-residual-50ep/checkpoint_epoch_40.pt"}
+{"time": 1797005729.7183754, "message": "checkpoint_saved", "epoch": 45, "loss": 21.414005066558868, "path": "/home/sylvan/rsna_bone_age/runs-new-improved/male-boneage-residual-50ep/checkpoint_epoch_45.pt"}
+{"time": 1797005891.0287347, "message": "checkpoint_saved", "epoch": 50, "loss": 17.624417052791667, "path": "/home/sylvan/rsna_bone_age/runs-new-improved/male-boneage-residual-50ep/checkpoint_epoch_50.pt"}

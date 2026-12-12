@@ -1,0 +1,10 @@
+{"time": 1794509975.707723, "message": "training_started", "run_id": "fix-check", "model": "gender", "epochs": 100}
+{"time": 1794509976.1881373, "message": "checkpoint_saved", "epoch": 1, "path": "runs-fix/fix-check/checkpoint_epoch_1.pt", "loss": 0.9262367486953735}
+{"time": 1794509976.1882555, "message": "epoch_completed", "epoch": 1, "avg_loss": 0.9262367486953735, "elapsed_seconds": 0.39341282844543457}
+{"time": 1794509976.4315653, "message": "checkpoint_saved", "epoch": 2, "path": "runs-fix/fix-check/checkpoint_epoch_2.pt", "loss": 0.398367307583491}
+{"time": 1794509976.4316726, "message": "epoch_completed", "epoch": 2, "avg_loss": 0.398367307583491, "elapsed_seconds": 0.5493335723876953}
+{"time": 1794509976.677703, "message": "checkpoint_saved", "epoch": 3, "path": "runs-fix/fix-check/checkpoint_epoch_3.pt", "loss": 0.0885280364503463}
+{"time": 1794509976.6778219, "message": "epoch_completed", "epoch": 3, "avg_loss": 0.0885280364503463, "elapsed_seconds": 0.7704558372497559}
+{"time": 1794509976.8834105, "message": "checkpoint_saved", "epoch": 4, "path": "runs-fix/fix-check/checkpoint_epoch_4.pt", "loss": 0.03731257929466665}
+{"time": 1794509976.8835227, "message": "epoch_completed", "epoch": 4, "avg_loss": 0.03731257929466665, "elapsed_seconds": 1.0498130321502686}
+{"time": 1794509976.8836968, "message": "max_time_reached", "elapsed_seconds": 1.0498130321502686}

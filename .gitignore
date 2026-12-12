@@ -1,0 +1,15 @@
+# Python virtual environment
+.venv/
+__pycache__/
+*.py[cod]
+
+# Training and test datasets
+boneage-training-dataset.csv
+boneage-test-dataset.csv
+boneage-training-dataset/
+boneage-test-dataset/
+
+# Local editor and OS files
+.vscode/
+.idea/
+.DS_Store

@@ -1,0 +1,2 @@
+{"time": 1794510598.4893696, "message": "checkpoint_saved", "epoch": 1, "loss": 0.7024901707967123, "path": "runs-clean/clean-gender/checkpoint_epoch_1.pt"}
+{"time": 1794510598.5410237, "message": "checkpoint_saved", "epoch": 2, "loss": 0.6740813056627909, "path": "runs-clean/clean-gender/checkpoint_epoch_2.pt"}

@@ -1,0 +1,10 @@
+{
+  "run_id": "gender-20261112-204337",
+  "model_name": "GenderClassifier",
+  "started_at": "2026-11-12 20:43:38",
+  "last_epoch": 1,
+  "best_loss": 0.6980293513280188,
+  "status": "completed",
+  "elapsed_seconds": 251.91973733901978,
+  "last_checkpoint": ""
+}

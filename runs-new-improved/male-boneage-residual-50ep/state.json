@@ -1,0 +1,13 @@
+{
+  "run_id": "male-boneage-residual-50ep",
+  "model_name": "ImprovedBoneAgeRegressor",
+  "started_at": "2026-12-11 17:51:02",
+  "last_epoch": 50,
+  "best_loss": 17.624417052791667,
+  "status": "completed",
+  "elapsed_seconds": 1628.0611595369992,
+  "target_epochs": 50,
+  "target_seconds": null,
+  "progress_percent": 100.0,
+  "last_checkpoint": ""
+}

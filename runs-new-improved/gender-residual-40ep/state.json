@@ -1,0 +1,13 @@
+{
+  "run_id": "gender-residual-40ep",
+  "model_name": "ImprovedGenderClassifier",
+  "started_at": "2026-12-11 16:03:57",
+  "last_epoch": 50,
+  "best_loss": 0.32890796215441004,
+  "status": "completed",
+  "elapsed_seconds": 2762.4835910939983,
+  "target_epochs": 50,
+  "target_seconds": null,
+  "progress_percent": 100.0,
+  "last_checkpoint": ""
+}

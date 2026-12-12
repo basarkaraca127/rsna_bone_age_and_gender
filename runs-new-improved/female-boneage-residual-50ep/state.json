@@ -1,0 +1,13 @@
+{
+  "run_id": "female-boneage-residual-50ep",
+  "model_name": "ImprovedBoneAgeRegressor",
+  "started_at": "2026-12-11 17:24:57",
+  "last_epoch": 50,
+  "best_loss": 19.841321854081357,
+  "status": "completed",
+  "elapsed_seconds": 1434.3503148880009,
+  "target_epochs": 50,
+  "target_seconds": null,
+  "progress_percent": 100.0,
+  "last_checkpoint": ""
+}

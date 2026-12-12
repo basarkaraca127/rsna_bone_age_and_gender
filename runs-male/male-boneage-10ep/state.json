@@ -1,0 +1,13 @@
+{
+  "run_id": "male-boneage-10ep",
+  "model_name": "BoneAgeRegressor",
+  "started_at": "2026-11-12 23:31:54",
+  "last_epoch": 10,
+  "best_loss": 34.28543052075985,
+  "status": "completed",
+  "elapsed_seconds": 208.02747670199824,
+  "target_epochs": 10,
+  "target_seconds": null,
+  "progress_percent": 100.0,
+  "last_checkpoint": ""
+}

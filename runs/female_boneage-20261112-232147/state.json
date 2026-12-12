@@ -1,0 +1,13 @@
+{
+  "run_id": "female_boneage-20261112-232147",
+  "model_name": "BoneAgeRegressor",
+  "started_at": "2026-11-12 23:21:47",
+  "last_epoch": 10,
+  "best_loss": 31.41511574729003,
+  "status": "completed",
+  "elapsed_seconds": 181.26243579199945,
+  "target_epochs": 10,
+  "target_seconds": null,
+  "progress_percent": 100.0,
+  "last_checkpoint": ""
+}

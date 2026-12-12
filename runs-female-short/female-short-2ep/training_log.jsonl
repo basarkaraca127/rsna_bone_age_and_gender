@@ -1,0 +1,2 @@
+{"time": 1794518416.5874467, "message": "checkpoint_saved", "epoch": 1, "loss": 111.64571378238476, "path": "/home/sylvan/rsna_bone_age/runs-female-short/female-short-2ep/checkpoint_epoch_1.pt"}
+{"time": 1794518435.50997, "message": "checkpoint_saved", "epoch": 2, "loss": 64.04254147221614, "path": "/home/sylvan/rsna_bone_age/runs-female-short/female-short-2ep/checkpoint_epoch_2.pt"}

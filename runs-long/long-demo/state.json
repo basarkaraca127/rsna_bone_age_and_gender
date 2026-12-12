@@ -1,0 +1,10 @@
+{
+  "run_id": "long-demo",
+  "model_name": "GenderClassifier",
+  "started_at": "2026-11-12 20:33:26",
+  "last_epoch": 39,
+  "best_loss": 6.0008042928529904e-05,
+  "status": "paused",
+  "elapsed_seconds": 19.67184829711914,
+  "last_checkpoint": ""
+}

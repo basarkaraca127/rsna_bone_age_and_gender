@@ -1,0 +1,3 @@
+{"time": 1794517051.6897905, "message": "checkpoint_saved", "epoch": 1, "loss": 0.6894685152539102, "path": "/home/sylvan/rsna_bone_age/runs-reset/gender-reset-3ep/checkpoint_epoch_1.pt"}
+{"time": 1794517093.1866953, "message": "checkpoint_saved", "epoch": 2, "loss": 0.6894301088301897, "path": "/home/sylvan/rsna_bone_age/runs-reset/gender-reset-3ep/checkpoint_epoch_2.pt"}
+{"time": 1794517132.3270283, "message": "checkpoint_saved", "epoch": 3, "loss": 0.6878265104109683, "path": "/home/sylvan/rsna_bone_age/runs-reset/gender-reset-3ep/checkpoint_epoch_3.pt"}

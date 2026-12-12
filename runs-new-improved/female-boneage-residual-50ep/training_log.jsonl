@@ -1,0 +1,10 @@
+{"time": 1797002844.2411997, "message": "checkpoint_saved", "epoch": 5, "loss": 117.26000730435962, "path": "/home/sylvan/rsna_bone_age/runs-new-improved/female-boneage-residual-50ep/checkpoint_epoch_5.pt"}
+{"time": 1797002987.9197006, "message": "checkpoint_saved", "epoch": 10, "loss": 114.33057451891874, "path": "/home/sylvan/rsna_bone_age/runs-new-improved/female-boneage-residual-50ep/checkpoint_epoch_10.pt"}
+{"time": 1797003131.2931595, "message": "checkpoint_saved", "epoch": 15, "loss": 108.12839917123173, "path": "/home/sylvan/rsna_bone_age/runs-new-improved/female-boneage-residual-50ep/checkpoint_epoch_15.pt"}
+{"time": 1797003273.552438, "message": "checkpoint_saved", "epoch": 20, "loss": 98.9327061125959, "path": "/home/sylvan/rsna_bone_age/runs-new-improved/female-boneage-residual-50ep/checkpoint_epoch_20.pt"}
+{"time": 1797003416.3990505, "message": "checkpoint_saved", "epoch": 25, "loss": 87.11546194697796, "path": "/home/sylvan/rsna_bone_age/runs-new-improved/female-boneage-residual-50ep/checkpoint_epoch_25.pt"}
+{"time": 1797003560.8564389, "message": "checkpoint_saved", "epoch": 30, "loss": 73.03463971965574, "path": "/home/sylvan/rsna_bone_age/runs-new-improved/female-boneage-residual-50ep/checkpoint_epoch_30.pt"}
+{"time": 1797003702.9303458, "message": "checkpoint_saved", "epoch": 35, "loss": 57.736372091069526, "path": "/home/sylvan/rsna_bone_age/runs-new-improved/female-boneage-residual-50ep/checkpoint_epoch_35.pt"}
+{"time": 1797003845.0533981, "message": "checkpoint_saved", "epoch": 40, "loss": 42.341849161044415, "path": "/home/sylvan/rsna_bone_age/runs-new-improved/female-boneage-residual-50ep/checkpoint_epoch_40.pt"}
+{"time": 1797003987.7519932, "message": "checkpoint_saved", "epoch": 45, "loss": 28.877801914947923, "path": "/home/sylvan/rsna_bone_age/runs-new-improved/female-boneage-residual-50ep/checkpoint_epoch_45.pt"}
+{"time": 1797004131.7909455, "message": "checkpoint_saved", "epoch": 50, "loss": 19.841321854081357, "path": "/home/sylvan/rsna_bone_age/runs-new-improved/female-boneage-residual-50ep/checkpoint_epoch_50.pt"}

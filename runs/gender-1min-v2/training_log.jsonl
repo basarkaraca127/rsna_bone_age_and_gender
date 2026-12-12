@@ -1,0 +1,2 @@
+{"time": 1794509805.1742864, "message": "training_started", "run_id": "gender-1min-v2", "model": "gender", "epochs": 100}
+{"time": 1794509865.1786842, "message": "max_time_reached", "elapsed_seconds": 60.004056453704834}

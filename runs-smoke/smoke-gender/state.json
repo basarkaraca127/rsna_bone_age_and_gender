@@ -1,0 +1,10 @@
+{
+  "run_id": "smoke-gender",
+  "model_name": "GenderClassifier",
+  "started_at": "2026-11-12 20:32:25",
+  "last_epoch": 1,
+  "best_loss": 0.7811761796474457,
+  "status": "completed",
+  "elapsed_seconds": 0.6277370452880859,
+  "last_checkpoint": ""
+}

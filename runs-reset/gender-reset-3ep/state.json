@@ -1,0 +1,13 @@
+{
+  "run_id": "gender-reset-3ep",
+  "model_name": "GenderClassifier",
+  "started_at": "2026-11-12 22:56:51",
+  "last_epoch": 3,
+  "best_loss": 0.6878265104109683,
+  "status": "completed",
+  "elapsed_seconds": 120.97660967399861,
+  "target_epochs": 3,
+  "target_seconds": null,
+  "progress_percent": 100.0,
+  "last_checkpoint": ""
+}
